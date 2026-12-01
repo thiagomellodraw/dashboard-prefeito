@@ -1,0 +1,155 @@
+{
+  "autoSync": true,
+  "sheets": {
+    "Administração": {
+      "url": "https://docs.google.com/spreadsheets/d/1n8j288BqiMZ46DsGTAPtWW0MYuulfCSdohbP666K9YE/edit",
+      "status": "ok",
+      "lastSync": "09:47:53",
+      "lastCount": 5
+    },
+    "Ambiente e Saneamento": {
+      "url": "https://docs.google.com/spreadsheets/d/1ueZjwc7-i5gAhAXcTNRuFl1O_AMH7UzCb6IclMmDkEQ/edit",
+      "status": "ok",
+      "lastSync": "09:47:55",
+      "lastCount": 9
+    },
+    "Obras": {
+      "url": "https://docs.google.com/spreadsheets/d/1soP3FV-PmzGgDfMTqjnWkMmePuXvJzRuoZs3ZDfKGc4/edit",
+      "status": "ok",
+      "lastSync": "09:47:57",
+      "lastCount": 28
+    },
+    "Educação": {
+      "url": "https://docs.google.com/spreadsheets/d/10QP4sOFFCzhlOxmHeOm_6FlWP13tTVtURiE1gM4DvZE/edit",
+      "status": "ok",
+      "lastSync": "09:47:59",
+      "lastCount": 12
+    },
+    "Saúde": {
+      "url": "https://docs.google.com/spreadsheets/d/145d8EchaELGyE8KFF0IYwj3bDfvRPpBbBaZYJziXZu4/edit",
+      "status": "ok",
+      "lastSync": "09:48:01",
+      "lastCount": 0
+    },
+    "Turismo": {
+      "url": "https://docs.google.com/spreadsheets/d/1s-rCsoscIBEAHycYZ8YrAp4fkIvnDdhw-FOeGTPFmNo/edit",
+      "status": "ok",
+      "lastSync": "09:48:03",
+      "lastCount": 8
+    },
+    "Segurança Pública": {
+      "url": "https://docs.google.com/spreadsheets/d/10Qby4DXpuecxPYmfyKDWLw0KkvQ4_6RVbpJhzCyLgqA/edit",
+      "status": "ok",
+      "lastSync": "09:48:05",
+      "lastCount": 5
+    },
+    "Serviços Públicos": {
+      "url": "https://docs.google.com/spreadsheets/d/1FJ9O6b7yCdtiFDIecVAE6mQaALBkM8-e7m8KHkrlAsw/edit",
+      "status": "ok",
+      "lastSync": "09:48:07",
+      "lastCount": 3
+    },
+    "Ordem Pública, Posturas e Fiscalização": {
+      "url": "https://docs.google.com/spreadsheets/d/1puuGhzW9uJLWWOHKo4oZJl7TcNrMFQi38VQy995ChA8/edit",
+      "status": "ok",
+      "lastSync": "09:48:09",
+      "lastCount": 2
+    },
+    "Mobilidade Urbana": {
+      "url": "https://docs.google.com/spreadsheets/d/1nFkLmv8NfL4YqIlMqQV4pe6RTvtQ-KP73PUeuxQ9Hkk/edit",
+      "status": "ok",
+      "lastSync": "09:48:11",
+      "lastCount": 14
+    },
+    "Habitação e Regularização Fundiária": {
+      "url": "https://docs.google.com/spreadsheets/d/1fHzkXnqEgv37hVGW3l_QCEj1YiEUfeiKk7Os7iFsGD8/edit",
+      "status": "ok",
+      "lastSync": "09:48:13",
+      "lastCount": 2
+    },
+    "Governo e Eventos": {
+      "url": "https://docs.google.com/spreadsheets/d/1_gARkwXUW83Q7audbRd4mP2XziqyxwXgByOigXB_krg/edit",
+      "status": "ok",
+      "lastSync": "09:48:15",
+      "lastCount": 0
+    },
+    "Desenvolvimento Social": {
+      "url": "https://docs.google.com/spreadsheets/d/14RKZ8Sf7KVMBTSWz5lKlnB5hdEUTl66hn9f9aljpkTI/edit",
+      "status": "ok",
+      "lastSync": "09:48:17",
+      "lastCount": 16
+    },
+    "Gabinete do Prefeito": {
+      "url": "https://docs.google.com/spreadsheets/d/1nXt-uLCLaWHPJgi3sb5qA7wm2pZwpvDNNUb4geN2e20/edit",
+      "status": "ok",
+      "lastSync": "09:48:19",
+      "lastCount": 0
+    },
+    "Procuradoria Geral": {
+      "url": "https://docs.google.com/spreadsheets/d/1jX78GthA_ltefdqYwbS3TL2koc-46jqrg3QX4AG8NSE/edit",
+      "status": "ok",
+      "lastSync": "09:48:22",
+      "lastCount": 0
+    },
+    "Controladoria Geral": {
+      "url": "https://docs.google.com/spreadsheets/d/1EoILmJTPRmDzhqS4A1ckPjOM5UUIYTL4SRsB2f54rZY/edit",
+      "status": "ok",
+      "lastSync": "09:48:24",
+      "lastCount": 2
+    },
+    "Compras e Licitação": {
+      "url": "https://docs.google.com/spreadsheets/d/1gqaNq_nywn2qwSuN83J5trZlUgVft94cHj093ubQEVk/edit",
+      "status": "ok",
+      "lastSync": "09:48:27",
+      "lastCount": 0
+    },
+    "Finanças e Orçamento": {
+      "url": "https://docs.google.com/spreadsheets/d/1pLLXgJRrvUQzf2WxgfpoLY4HOZXpBtbmVR2ByHzbnMI/edit",
+      "status": "ok",
+      "lastSync": "09:48:29",
+      "lastCount": 0
+    },
+    "Administração Tributária": {
+      "url": "https://docs.google.com/spreadsheets/d/1_oIbV3WqnTRAP2cw2J5sKsY4brM-K6IMTjDJOevD9Qc/edit",
+      "status": "ok",
+      "lastSync": "09:48:31",
+      "lastCount": 1
+    },
+    "FIPAC": {
+      "url": "https://docs.google.com/spreadsheets/d/1ohQ1tForNcF37jte8vcPXBKOzkbkus5l09TIpVPBJg0/edit",
+      "status": "ok",
+      "lastSync": "09:48:33",
+      "lastCount": 2
+    },
+    "IPC": {
+      "url": "https://docs.google.com/spreadsheets/d/1OQhPA6LeodV-0NFihSRpu8oIHBlB4E2iRZZ_fVfteN0/edit",
+      "status": "ok",
+      "lastSync": "09:48:35",
+      "lastCount": 0
+    },
+    "FUNTEC": {
+      "url": "https://docs.google.com/spreadsheets/d/117u1rVaERemlomdpwiLUomvb13uUKVPL6M5r7hB2KCI/edit",
+      "status": "ok",
+      "lastSync": "09:48:37",
+      "lastCount": 14
+    },
+    "IDAC": {
+      "url": "https://docs.google.com/spreadsheets/d/1tyDzCLiJuaEEoSN7p5pDwPrEyuZHvAh1HyBk38caJ48/edit",
+      "status": "ok",
+      "lastSync": "09:48:39",
+      "lastCount": 1
+    },
+    "PROCON": {
+      "url": "https://docs.google.com/spreadsheets/d/1pvlLBjGYdro3GIbwjURBkXJPRZ5GeLqDzA3mEmYTROA/edit",
+      "status": "ok",
+      "lastSync": "09:48:41",
+      "lastCount": 2
+    },
+    "Cultura": {
+      "url": "https://docs.google.com/spreadsheets/d/1WS_4qBMeaAcqV8UcSSNvlitfJ_X50TzViz_kU7q7GoQ/edit",
+      "status": "ok",
+      "lastSync": "09:48:43",
+      "lastCount": 16
+    }
+  }
+}
